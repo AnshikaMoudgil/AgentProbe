@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
-# AgentProbe Installer — https://github.com/tomerhakak/agentprobe
-# Usage: curl -fsSL https://raw.githubusercontent.com/tomerhakak/agentprobe/main/install.sh | bash
+# AgentProbe Installer
+# Usage: bash install.sh
 set -euo pipefail
 
 VERSION="0.2.0"
-REPO="tomerhakak/agentprobe"
 INSTALL_DIR="${AGENTPROBE_HOME:-$HOME/.agentprobe}"
 BIN_DIR="$INSTALL_DIR/bin"
 VENV_DIR="$INSTALL_DIR/venv"
@@ -56,7 +55,7 @@ ok "Virtual environment ready"
 # Activate and install
 info "Installing AgentProbe..."
 "$VENV_DIR/bin/pip" install --quiet --upgrade pip
-"$VENV_DIR/bin/pip" install --quiet "agentprobe @ git+https://github.com/${REPO}.git@v${VERSION}"
+"$VENV_DIR/bin/pip" install --quiet "agentprobe==${VERSION}"
 ok "AgentProbe $VERSION installed"
 
 # Create wrapper script
@@ -97,5 +96,5 @@ printf "    ${CYAN}agentprobe record${RESET}           # record an agent run\n"
 printf "    ${CYAN}agentprobe test${RESET}             # run tests\n"
 printf "    ${CYAN}agentprobe platform start${RESET}   # launch web dashboard\n"
 echo ""
-printf "  Docs: ${CYAN}https://github.com/${REPO}${RESET}\n"
+printf "  Docs: ${CYAN}https://agentprobe.dev/docs${RESET}\n"
 echo ""

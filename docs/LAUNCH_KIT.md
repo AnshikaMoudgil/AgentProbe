@@ -1,7 +1,7 @@
 # AgentProbe Launch Content Kit
 
 > **Copy-paste ready content for every platform.**
-> GitHub: https://github.com/tomerhakak/agentprobe
+> GitHub: https://agentprobe.dev
 > Tagline: "pytest for AI Agents -- Record, test, and monitor AI agents locally."
 
 ---
@@ -17,7 +17,7 @@ Show HN: AgentProbe – pytest for AI agents. Record, test, fuzz, replay locally
 **URL to submit:**
 
 ```
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 ```
 
 **Best time to post:** Tuesday, 6:00 AM PT
@@ -77,7 +77,7 @@ Quick example:
 
 Install: `pip install agentprobe`
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 
 MIT licensed. Feedback welcome — especially on what assertions or features you'd want for your agent workflows.
 ```
@@ -109,7 +109,7 @@ Works with OpenAI, Anthropic, LangChain, CrewAI, or any custom agent. Fully loca
 
 `pip install agentprobe`
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 
 Open source (MIT). Would love to hear what testing challenges you're facing with agents.
 ```
@@ -148,7 +148,7 @@ Everything runs locally. No data sent anywhere. MIT licensed.
 
 `pip install agentprobe`
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 ```
 
 ---
@@ -208,7 +208,7 @@ I built a Python testing library specifically for AI agents. If you've tried to 
 
 Built with Click, Rich, Pydantic, and FastAPI. Python 3.10+. MIT licensed.
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 
 Happy to answer questions about the design or take feature requests.
 ```
@@ -248,7 +248,7 @@ Example test:
         A.total_cost_less_than(0.05)
         A.no_pii_in_output()
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 
 MIT licensed. `pip install agentprobe`
 ```
@@ -285,7 +285,7 @@ I built pytest for AI agents — record, test, and monitor your agents locally
 
 `pip install agentprobe`
 
-GitHub: https://github.com/tomerhakak/agentprobe
+GitHub: https://agentprobe.dev
 
 Would love feedback from anyone building agents!
 ```
@@ -308,7 +308,7 @@ All local. All offline. All in your CI pipeline.
 
 It's called AgentProbe, and it's open source.
 
-github.com/tomerhakak/agentprobe
+agentprobe.dev
 ```
 
 **Tweet 2 (The problem):**
@@ -372,7 +372,7 @@ AgentProbe is:
 pip install agentprobe
 
 Star it if this is useful:
-github.com/tomerhakak/agentprobe
+agentprobe.dev
 
 What assertions would you want? Reply and I'll add them.
 ```
@@ -399,7 +399,7 @@ It integrates natively with pytest, works with any agent framework (OpenAI, Anth
 We're at v0.1.0 and looking for feedback from teams building production agents.
 
 pip install agentprobe
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 
 MIT licensed. If you're shipping AI agents without tests, you're shipping bugs you can't see.
 
@@ -415,7 +415,7 @@ MIT licensed. If you're shipping AI agents without tests, you're shipping bugs y
 title: "I Built pytest for AI Agents — Here's Why Agent Testing Is Broken"
 published: true
 tags: ai, python, testing, opensource
-cover_image: https://raw.githubusercontent.com/tomerhakak/agentprobe/main/docs/assets/cover.png
+cover_image: docs/assets/cover.png
 ---
 
 We test our APIs. We test our frontends. We test our data pipelines. But AI agents? We cross our fingers and ship.
@@ -597,7 +597,7 @@ agentprobe init
 agentprobe test
 ```
 
-GitHub: [github.com/tomerhakak/agentprobe](https://github.com/tomerhakak/agentprobe)
+GitHub: https://agentprobe.dev
 
 MIT licensed. Star the repo if it's useful, open an issue if it's not. I'm actively building based on community feedback — what assertions or features would make this useful for your agents?
 ```
@@ -665,7 +665,7 @@ It has a LangChain adapter built in. Works as a native pytest plugin.
 You can also replay recordings with different models and compare output similarity + cost, and fuzz for prompt injections automatically.
 
 pip install agentprobe[langchain]
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 
 MIT licensed. Would love feedback from LangChain builders!
 ```
@@ -688,7 +688,7 @@ If you're building agents with the OpenAI SDK, AgentProbe records every API call
 Has a built-in OpenAI adapter. Native pytest integration.
 
 pip install agentprobe[openai]
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 
 Feedback welcome!
 ```
@@ -705,7 +705,7 @@ Records agent traces (LLM calls, tool invocations, routing decisions), then you 
 Has a built-in Anthropic SDK adapter. The replay feature is great for comparing Claude models — record with Sonnet, replay with Haiku, see the cost/quality tradeoff instantly.
 
 pip install agentprobe[anthropic]
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 
 MIT licensed. Would love feedback from folks building Claude-powered agents!
 ```
@@ -728,7 +728,7 @@ If you're building anything that calls LLMs and tools, this gives you:
 Built with Click, Rich, Pydantic, FastAPI. Python 3.10+. Native pytest integration.
 
 pip install agentprobe
-https://github.com/tomerhakak/agentprobe
+https://agentprobe.dev
 
 MIT licensed. PRs welcome!
 ```
@@ -756,13 +756,13 @@ THE PROBLEM: AI agents are shipping to production untested. We have mature testi
 
 WHAT AGENTPROBE DOES: It captures everything an agent does into portable trace files, then provides 35+ built-in assertions for output quality, cost budgets, latency, tool usage patterns, PII detection, and safety. Developers can replay recordings with different models to make data-driven model decisions (e.g., "switching from GPT-4o to Claude Sonnet reduces cost 47% with 94% output similarity"). The fuzzer automatically tests agents against 47+ prompt injection variants. It integrates as a native pytest plugin and runs in CI/CD pipelines. Framework-agnostic: works with OpenAI, Anthropic, LangChain, CrewAI, or any custom agent.
 
-WHY NOW: The agent ecosystem is exploding — LangChain, CrewAI, OpenAI Agents SDK, Anthropic tool use — but testing infrastructure hasn't kept up. AgentProbe fills that gap. It's MIT licensed, on PyPI (pip install agentprobe), and the GitHub repo is at https://github.com/tomerhakak/agentprobe.
+WHY NOW: The agent ecosystem is exploding — LangChain, CrewAI, OpenAI Agents SDK, Anthropic tool use — but testing infrastructure hasn't kept up. AgentProbe fills that gap. It's MIT licensed, on PyPI (pip install agentprobe), and the GitHub repo is at https://agentprobe.dev.
 
 Happy to provide additional details, screenshots, or a demo. Thank you for considering it for inclusion.
 
 Best,
-Tomer Hakak
-https://github.com/tomerhakak/agentprobe
+AgentProbe Team
+https://agentprobe.dev
 ```
 
 ---

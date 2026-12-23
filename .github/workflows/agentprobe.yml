@@ -49,7 +49,7 @@ jobs:
 
       - name: Run AgentProbe
         id: agentprobe
-        uses: tomerhakak/agentprobe@v1
+        uses: ./
         with:
           test-dir: 'tests/'
           cost-limit: ${{ github.event.inputs.cost-limit || '5.0' }}

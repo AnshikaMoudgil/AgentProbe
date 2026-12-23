@@ -1315,7 +1315,7 @@ plugins:
   - name: "agentprobe-medical"     # from PyPI
     version: ">=1.0"
   - name: "./plugins/my_custom"     # local directory
-  - name: "git+https://github.com/user/agentprobe-plugin.git"  # from git
+  - name: "agentprobe-plugin"           # from PyPI
 ```
 
 ---
@@ -1391,7 +1391,7 @@ agent-tests:
 ```yaml
 # .pre-commit-config.yaml
 repos:
-  - repo: https://github.com/agentprobe/agentprobe
+  - repo: local
     rev: v1.0.0
     hooks:
       - id: agentprobe-quick

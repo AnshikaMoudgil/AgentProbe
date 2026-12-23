@@ -189,7 +189,7 @@ Here's the repo: [link]
 Show HN: AgentProbe – pytest for AI agents (open source)
 ```
 
-**URL**: `https://github.com/agentprobe-dev/agentprobe`
+**URL**: `https://agentprobe.dev`
 
 **First comment** (post immediately after submission):
 ```
@@ -327,7 +327,7 @@ def test_refund(agent):
 ```
 AgentProbe is 100% open source (MIT).
 
-GitHub: github.com/agentprobe-dev/agentprobe
+Docs: agentprobe.dev
 Docs: agentprobe.dev
 Discord: discord.gg/agentprobe
 
@@ -489,7 +489,7 @@ Publish every **Wednesday at 10 AM PT** on blog + Dev.to + cross-post summary on
 
 ### 4.4 awesome-agentprobe List
 
-Create `github.com/agentprobe-dev/awesome-agentprobe`:
+Create `awesome-agentprobe`:
 
 **Sections**:
 - Official Resources (docs, blog, Discord)

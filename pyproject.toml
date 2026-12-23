@@ -63,10 +63,7 @@ agentprobe = "agentprobe.cli.main:cli"
 agentprobe = "agentprobe.plugins.pytest_plugin"
 
 [project.urls]
-Homepage = "https://github.com/agentprobe/agentprobe"
 Documentation = "https://agentprobe.dev/docs"
-Repository = "https://github.com/agentprobe/agentprobe"
-Issues = "https://github.com/agentprobe/agentprobe/issues"
 
 [tool.ruff]
 target-version = "py310"

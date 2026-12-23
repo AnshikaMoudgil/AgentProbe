@@ -9,17 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tomerhakak/agentprobe/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
   <a href="https://pypi.org/project/agentprobe/"><img src="https://img.shields.io/pypi/v/agentprobe?color=green" alt="PyPI version"></a>
   <a href="https://pypi.org/project/agentprobe/"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+"></a>
-  <a href="https://github.com/tomerhakak/agentprobe/actions"><img src="https://img.shields.io/github/actions/workflow/status/tomerhakak/agentprobe/ci.yml?label=CI" alt="GitHub Actions"></a>
-  <a href="https://github.com/tomerhakak/agentprobe/stargazers"><img src="https://img.shields.io/github/stars/tomerhakak/agentprobe?style=social" alt="GitHub Stars"></a>
 </p>
 
 <p align="center">
   <a href="https://agentprobe.dev/docs">Docs</a> &middot;
   <a href="https://agentprobe.dev/pro">Pro</a> &middot;
-  <a href="https://github.com/tomerhakak/agentprobe/tree/main/examples">Examples</a> &middot;
+  <a href="examples">Examples</a> &middot;
   <a href="https://discord.gg/agentprobe">Discord</a>
 </p>
 
@@ -35,8 +33,8 @@
 # pip (recommended)
 pip install agentprobe
 
-# or one-line installer (macOS, Linux, WSL)
-curl -fsSL https://raw.githubusercontent.com/tomerhakak/agentprobe/main/install.sh | bash
+# or run the local installer (macOS, Linux, WSL)
+bash install.sh
 ```
 
 Then get started:
@@ -287,7 +285,7 @@ AgentProbe is framework-agnostic. Use it with anything.
 ### GitHub Action
 
 ```yaml
-- uses: tomerhakak/agentprobe@v1
+- uses: ./
   with:
     args: test --ci --report report.html
 ```
@@ -635,7 +633,6 @@ See more in the [`examples/`](examples/) directory.
 Contributions are welcome. Here is how to get started:
 
 ```bash
-git clone https://github.com/tomerhakak/agentprobe.git
 cd agentprobe
 pip install -e ".[dev,all]"
 pytest
@@ -653,5 +650,5 @@ Please open an issue before submitting large PRs so we can discuss the approach.
 ---
 
 <p align="center">
-  <sub>Built by <a href="https://github.com/tomerhakak">@tomerhakak</a> &middot; <a href="https://agentprobe.dev">agentprobe.dev</a></sub>
+  <sub><a href="https://agentprobe.dev">agentprobe.dev</a></sub>
 </p>

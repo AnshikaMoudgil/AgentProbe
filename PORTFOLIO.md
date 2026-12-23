@@ -76,4 +76,4 @@ This project shows that I can:
 
 ## Notes for employers
 
-This is a personal portfolio project by Tomer Hakak. The repository is intended to demonstrate practical AI-agent, automation, testing, and data-oriented thinking. The project was developed as part of hands-on learning and portfolio building in the AI/automation space.
+This is a personal portfolio project. The repository is intended to demonstrate practical AI-agent, automation, testing, and data-oriented thinking. The project was developed as part of hands-on learning and portfolio building in the AI/automation space.

@@ -94,7 +94,7 @@ If you're shipping agents without tests, you're not shipping software. You're sh
 
 Star it. Try it. Break it.
 
-github.com/tomerhakak/agentprobe
+agentprobe.dev
 
 ---
 ---
